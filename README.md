@@ -13,12 +13,10 @@ A simple command-line client for the Gemini API.
 
 ## Setup
 1. Install Python 3
-2. Install the library:
-3. pip install google-genai
-4. Get a Gemini API key from Google AI Studio
-5. Set the environment variable:
-6. set GEMINI_API_KEY=your-key-here
-7. Run:python first_ai.py
+2. Install the library: `pip install google-genai`
+3. Get a Gemini API key from Google AI Studio
+4. Set the environment variable: `set GEMINI_API_KEY=your-key-here`
+5. Run: `python first_ai.py`
  
 ## Notes
 This is a learning project. The API key is never stored in the code.
